@@ -1,4 +1,4 @@
-# WordPress with Docker Compose
+# WordPress with Podman Compose
 
 This Compose stack runs WordPress, Nginx, and MariaDB. Nginx publishes port `8080` and proxies requests to WordPress. WordPress connects to MariaDB over a private `database` network; Nginx and WordPress share a separate `web` network. Named volumes persist WordPress files and database data.
 
